@@ -1,0 +1,9 @@
+Package: pl.kacper.check
+Name: Check
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Universal iOS 6 Lichess client with offline Stockfish 11, Walnut Parlor craftsmanship, and full Lichess Board API support.
+Maintainer: matczaak
+Author: matczaak
+Section: Games
+Depends: firmware (>= 6.0)

@@ -1,0 +1,5 @@
+#!/bin/sh
+chown -R root:wheel /Applications/Check.app 2>/dev/null || true
+chmod 0755 /Applications/Check.app/Check 2>/dev/null || true
+su mobile -c uicache >/dev/null 2>&1 || true
+exit 0

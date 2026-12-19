@@ -1,0 +1,19 @@
+# Theos & build outputs
+.theos/
+packages/
+*.deb
+*.ipa
+*.dSYM/
+
+# Local backups & scratch
+backups/
+*.bak
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
